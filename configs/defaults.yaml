@@ -1,0 +1,46 @@
+project:
+  name: demucs_6stem_project
+
+separation:
+  model: htdemucs_6s
+  device: auto
+  segment: 7.8
+  overlap: 0.25
+  shifts: 1
+  samplerate: 44100
+  clip_mode: rescale
+  stem_names:
+    - vocals
+    - drums
+    - bass
+    - guitar
+    - piano
+    - other
+  baseline_stem_names:
+    - vocals
+    - drums
+    - bass
+    - other
+
+heuristics:
+  empty_stem_rms: 0.003
+  low_energy_ratio: 0.02
+  clipping_peak: 0.999
+  abnormal_duration_tolerance_sec: 0.05
+
+visualization:
+  dpi: 140
+  figure_seconds: 30
+  n_fft: 2048
+  hop_length: 512
+
+evaluation:
+  metrics:
+    - sisdr
+    - museval_sdr
+  default_stems:
+    - vocals
+    - drums
+    - bass
+    - other
+

@@ -1,0 +1,11 @@
+demucs==4.0.1
+numpy>=1.24
+pandas>=2.0
+matplotlib>=3.8
+soundfile>=0.12
+PyYAML>=6.0
+tqdm>=4.66
+torch>=2.1
+torchaudio>=2.1
+museval>=0.4.1
+
